@@ -1,0 +1,18 @@
+upload_filename,bytes,sha256,scope
+WAN240_review.zip,4228959,e6e411a905cc5b273a8d3f835c909ad8b321fab9dee6419f9fc1e19b2acebce3,Main Table 2 and WAN target-hit comparison; Supplementary Table S-XLIV; 240 formal public-link records
+WAN_CPU_review.zip,875664,06e1a8528a9c9f0c2806416dbf240bbc39077aac92129eecd66c99408881199d,"Original WAN executable CPU prototype sources, manifest and WLAN A baseline records; companion to WAN240"
+TCP360_review.zip,10507963,3684e1a82a0c746e9dab738dd753741bfdf1212f91c7f91203237c1084f56019,Main TCP360 paired-difference figure and Tables 3–4; Supplementary Fig. S-V; 360 formal records
+WAN_flow_v6_evidence.zip,9306258,fe847c9626418458c1840e5cb31649ab31118bf919606b5397e783a3b3b33936,"Main assignable-flow-pool figure; Supplementary Tables S-XLVI–S-XLVII; raw flow archive, starts correction and regeneration script"
+NetEm_earlier_diagnostics.zip,335582,e32c617705b7c6dd83619b5e75dfe2d17e53348359daa3885c45a13390f00474,"Supplementary Tables S-XLV and S-XLVIII; earlier loopback diagnostic, failed pilot and download-path checks"
+NetEm_e2e_and_qualification.zip,2550377,c4b30d17472d6b04ae8856701ad077b302b038f6df9b92df25c379be902b4c87,Main fixed-deadline figure; Supplementary Tables S-L–S-LI; v12/v13 qualification and 120-run fixed-plan comparison
+FL_review_evidence_part1.zip,18002188,6a6df0991f96d7ce0f62497516272757cb5762caf518ba382dc510c5d7b70086,"Part 1 of 2; extract both into the same directory. Main synthetic paired results and primary auxiliary real-data evidence; controller/simulator, runs, source registers and legacy evidence maps"
+FL_review_evidence_part2.zip,16024650,caaeb5ab574c78a9cd303b363489084f193c4d758baae41ac1dc9268373335be,"Part 2 of 2; extract both into the same directory. Main synthetic paired results and primary auxiliary real-data evidence; controller/simulator, runs, source registers and legacy evidence maps"
+FedCG_CT_review_extension.zip,2779033,eb2bff81b594d30460db4c9c0dc70aba15019cd7bc53d955250c117f0b5f38df,Main FedCG-CT adaptation table; Supplementary Table S-XX
+FedCS_CT_review_extension.zip,1086643,21eb2a1d6bd1bbb0e93f6526bd1c0de4313cb457a3c8247843a021313f82f959,Supplementary Table S-XXXIV
+Deadline_stress_review_extension.zip,12373943,407be77561c440dfa94b7b5d610e7bd517774e8ca70879c5a7b04ee9192fbfe5,Supplementary Tables S-XXI–S-XXII; deadline stress records
+FedScale_profile_review_extension.zip,21709953,bb896d5835341abf1c27b8722167574f2023e22146ff4464316596d3eeb6d106,Supplementary Table S-XXXV and public static profile provenance
+Work_budget_extension_review.zip,3522323,bbc5e87a60b264075b6c8a30e161df908fb83ff8a666a0102a3fed8fb43e92dd,Supplementary Table S-XLIII and byte-budget extension audit
+Reviewer_audit_extension.zip,33769,6b8dc861ea26466d89bac28de85dac5ccf796a3b29073c9723acd072135e5321,"Workload/trace records and post hoc audit, including Supplementary Tables S-XXXVI–S-XXXVIII"
+FixedE_Trace_reporting_extension.zip,241064,2f76b34147d147e156e6f9743a9afbee03181fe929debf0acec7b8fe9bcf0a95,Fixed-E and trace diagnostics; paired summaries and service probe records
+mechanism_audit_v1.zip,1126269,124e2245592e8e250ebe628f23dbc8951564feb514ad081ad02a8c77a67bddbd,Main mechanism ablation and Supplementary Table S-XXXIX
+Equal_work_confirmation.zip,1646409,f5788fa351a70c447c3a385c716a1d9e2141acbd77a2702d6f9ae45706cbe790,"Supplementary Tables S-XL–S-XLII; frozen registration, confirmatory runs, and paired statistics"
